@@ -1,0 +1,10 @@
+From: Training Sender <sender@example.com>
+Reply-To: review@example.net
+Return-Path: <bounce@example.net>
+Received: from mail.example.com by gateway.example.net; Thu, 10 Dec 2026 12:00:00 +0000
+Authentication-Results: gateway.example.net; spf=fail; dkim=fail
+Subject: Urgent account review
+Message-ID: <training-001@example.com>
+Content-Type: text/plain; charset=UTF-8
+
+Synthetic training message. Verify at https://account-check.invalid/review
